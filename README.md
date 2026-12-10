@@ -6,11 +6,13 @@
 
 ### 프로젝트 영상
 
-[![프로젝트 영상 재생](https://img.youtube.com/vi/gNIhSt-vHtM/hqdefault.jpg)](https://www.youtube.com/watch?v=gNIhSt-vHtM)
+썸네일을 클릭하면 [영상 페이지](https://perpet99.github.io/dapier_project/)에서 재생할 수 있습니다.
 
-[![프로젝트 쇼츠 1 재생](https://img.youtube.com/vi/ix7TaduBYJg/hqdefault.jpg)](https://www.youtube.com/shorts/ix7TaduBYJg)
+[![프로젝트 영상 재생](https://img.youtube.com/vi/gNIhSt-vHtM/hqdefault.jpg)](https://perpet99.github.io/dapier_project/#video)
 
-[![프로젝트 쇼츠 2 재생](https://img.youtube.com/vi/POZ2iNUweos/hqdefault.jpg)](https://www.youtube.com/shorts/POZ2iNUweos)
+[![프로젝트 쇼츠 1 재생](https://img.youtube.com/vi/ix7TaduBYJg/hqdefault.jpg)](https://perpet99.github.io/dapier_project/#shorts-1)
+
+[![프로젝트 쇼츠 2 재생](https://img.youtube.com/vi/POZ2iNUweos/hqdefault.jpg)](https://perpet99.github.io/dapier_project/#shorts-2)
 
 | 폴더 | 내용 | 상세 문서 |
 |---|---|---|
