@@ -4,6 +4,14 @@
 
 이 문서는 처음 합류한 사람이 **하드웨어를 꾸미고, 소프트웨어를 설치하고, 전체를 실행**하기까지의 순서를 담습니다. 세부 내용은 하위 폴더 문서로 연결합니다.
 
+### 프로젝트 영상
+
+[![프로젝트 영상 재생](https://img.youtube.com/vi/gNIhSt-vHtM/hqdefault.jpg)](https://www.youtube.com/watch?v=gNIhSt-vHtM)
+
+[![프로젝트 쇼츠 1 재생](https://img.youtube.com/vi/ix7TaduBYJg/hqdefault.jpg)](https://www.youtube.com/shorts/ix7TaduBYJg)
+
+[![프로젝트 쇼츠 2 재생](https://img.youtube.com/vi/POZ2iNUweos/hqdefault.jpg)](https://www.youtube.com/shorts/POZ2iNUweos)
+
 | 폴더 | 내용 | 상세 문서 |
 |---|---|---|
 | [car2/](car2/) | 4륜 주행 베이스 펌웨어(ESP32 + ST3215 서보 4개)와 단독 테스트 도구 | [car2/readme.md](car2/readme.md) |
